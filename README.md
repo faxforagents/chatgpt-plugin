@@ -21,7 +21,7 @@
 <p align="center">
   <a href="https://github.com/faxforagents/chatgpt-plugin/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/faxforagents/chatgpt-plugin/ci.yml?branch=main&label=ci" alt="CI"></a>
   <a href="https://github.com/faxforagents/chatgpt-plugin/blob/main/LICENSE"><img src="https://img.shields.io/badge/licence-MIT-1f6feb" alt="MIT licence"></a>
-  <a href="https://faxforagents.com/mcp/"><img src="https://img.shields.io/badge/MCP-17%20tools-6b4fbb" alt="MCP"></a>
+  <a href="https://faxforagents.com/mcp/"><img src="https://img.shields.io/badge/MCP-18%20tools-6b4fbb" alt="MCP"></a>
 </p>
 
 Fax for Agents is a fax API, a hosted MCP server and SDKs built so AI agents can send and receive faxes.
@@ -119,6 +119,7 @@ Never paste keys or tokens into chat or package files.
 | `quote_fax` | Get a quote for the proposed fax. |
 | `send_approved_fax` | Send a fax within approved permissions. |
 | `get_fax_status` | Read fax status and provider evidence. |
+| `get_fax_receipt` | Read the receipt of an ended fax. |
 | `list_faxes` | List faxes. |
 | `get_fax_balance` | Read the account balance. |
 | `cancel_fax` | Request fax cancellation. |
